@@ -5,12 +5,12 @@ This project provides Terraform configuration to:
 - Create a VPC, subnets, and security basics.
 - Create an EKS cluster with managed node group.
 - Install **ArgoCD**, **Prometheus** and **Grafana** using the Helm provider.
-
 **Notes & assumptions**
 - This is a tested skeleton designed to be easy to adapt. It uses the community `eks` module pattern (commented) and standard AWS resources.
 - You must have AWS credentials available via environment variables, shared credentials file (`~/.aws/credentials`), or an IAM role.
 - Terraform >= 1.3 recommended and the AWS provider >= 4.x. Adjust versions to your environment.
 - After `terraform apply` the Helm provider uses the generated kubeconfig to install charts.
+
 
 ## Overview
 1. Edit `terraform.tfvars` with your AWS region and key pair name.
